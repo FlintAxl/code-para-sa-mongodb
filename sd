@@ -1,0 +1,47 @@
+PS C:\Users\PC\Desktop\-ITCP318-s-2025-master> cd frontend
+PS C:\Users\PC\Desktop\-ITCP318-s-2025-master\frontend> npm create vite@latest
+Need to install the following packages:
+create-vite@7.1.1
+Ok to proceed? (y)
+
+
+> npx
+> create-vite
+
+│
+◇  Project name:
+│  vite-project
+│
+◇  Select a framework:
+│
+◇  Select a variant:
+│  JavaScript
+│
+◇  Scaffolding project in C:\Users\PC\Desktop\-ITCP318-s-2025-master\frontend\vite-project...
+│
+└  Done. Now run:
+
+  npm install
+  npm run dev
+
+PS C:\Users\PC\Desktop\-ITCP318-s-2025-master\frontend> cd vite-project
+PS C:\Users\PC\Desktop\-ITCP318-s-2025-master\frontend\vite-project> npm install    
+
+added 152 packages, and audited 153 packages in 2m
+
+33 packages are looking for funding
+  run `npm fund` for details
+
+found 0 vulnerabilities
+PS C:\Users\PC\Desktop\-ITCP318-s-2025-master\frontend\vite-project> npm run dev    
+
+> vite-project@0.0.0 dev
+> vite
+
+
+  VITE v7.1.3  ready in 579 ms
+
+  ➜  Local:   http://localhost:5173/
+  ➜  Network: use --host to expose
+  ➜  press h + enter to show help
+
